@@ -2,9 +2,9 @@
 * Installiere das Java SE Development Kit (es wird mindestens Java 8 benötigt):  
 => Oracle Download: http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 * Installiere eine Java IDE (z.B. Eclipse, Netbeans, IntelliJ, ...):  
-=> Netbeans Download: https://netbeans.org/downloads/
-=> Eclipse Download: https://eclipse.org/downloads/
-=> ItelliJ Download: https://www.jetbrains.com/idea/download/#section=windows
+=> Netbeans Download: https://netbeans.org/downloads/  
+=> Eclipse Download: https://eclipse.org/downloads/  
+=> ItelliJ Download: https://www.jetbrains.com/idea/download/#section=windows  
 
 ## 2. Schritt (Versionierungssystem einrichten und Repository auschecken):
 * Installiere Git auf deinem Rechner  
